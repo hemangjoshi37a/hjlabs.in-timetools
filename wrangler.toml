@@ -1,0 +1,11 @@
+name = "hjlabs-timetools"
+main = "src/index.js"
+compatibility_date = "2024-12-01"
+workers_dev = true
+
+routes = [{ pattern = "time.hjlabs.in", custom_domain = true }]
+
+[vars]
+ENVIRONMENT = "production"
+SITE_URL = "https://time.hjlabs.in"
+SITE_NAME = "TimeTools - Epoch, Cron & Timezone Developer Tools"
